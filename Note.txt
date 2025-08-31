@@ -1,0 +1,29 @@
+GPT recommendations for the project
+
+Data Fetching & API Communication
+** Server Components + fetch → for SEO/static data.
+** Client Components + React Query → for dynamic, user-specific, or frequently updated data
+
+State Management
+** If state comes from the backend → React Query.
+** If state is only UI concern → Zustand (or context).
+
+Authentication & Authorization
+** Next Auth
+
+Styling & Components
+** You already use TailwindCSS + shadcn/ui → perfect combo.
+** Add Radix UI under the hood (shadcn already uses it).
+** Keep consistent design system (button, card, input, etc. centralized).
+
+Forms & Validation
+** Use react-hook-form + zod for type-safe schema validation.
+** Good for signup, posting jobs, quotes, etc.
+** Works seamlessly with React Query mutations.
+
+Error & Loading Handling
+** React Query gives you isLoading, isError, retry strategies.
+** For enterprise UX:
+    ** Add global toast notifications (shadcn/ui has toast).
+    ** Add skeleton loaders for lists, cards.
+    ** Add error boundaries.
